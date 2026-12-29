@@ -1,7 +1,3 @@
-.
-
-![You've been pwned banner](banner.png)
-
 I'm an aspiring Penetration Tester with a growing focus on Application Security. My interest lies in understanding how modern applications work, identifying security vulnerabilities, and exploring ways to make them more secure.
 
 My background in web development gives me a foundation in understanding application architecture, client-side technologies, and common web vulnerabilities. I enjoy hands-on security testing, vulnerability research, CTF challenges, and documenting my learning through practical projects.
